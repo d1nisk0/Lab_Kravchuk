@@ -1,0 +1,4 @@
+﻿  calc.cpp
+C:\Users\Студент\Desktop\Кн-302\Інженерія ПЗ\lab 2\calc\calc\calc.cpp(4,9): warning C4101: a: неиспользованная локальная переменная
+C:\Users\Студент\Desktop\Кн-302\Інженерія ПЗ\lab 2\calc\calc\calc.cpp(4,12): warning C4101: b: неиспользованная локальная переменная
+  calc.vcxproj -> C:\Users\Студент\Desktop\Кн-302\Інженерія ПЗ\lab 2\calc\x64\Debug\calc.exe
