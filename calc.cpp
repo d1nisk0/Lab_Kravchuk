@@ -2,7 +2,7 @@
 using namespace std;
 int main() {
     int a, b;
-cout << "Calculator v1.5 (Master Update)" << endl;
+cout << "Calculator v2.0 (Final)" << endl;
 cout << "Enter a and b: ";
 cin >> a >> b;
 cout << "Sum = " << (a + b) << endl;
